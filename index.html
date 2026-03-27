@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for the microphone icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <!-- Header Section -->
+        <div class="header">
+            <img src="chat.webp" alt="Chatbot Logo" class="logo">
+            <h1 class="title">Picaso - An AI Agent</h1>
+        </div>
+
+        <!-- Chat UI Section -->
+        <div class="chat-container">
+            
+            <!-- Chat Box where messages will appear -->
+            <div id="box" class="chat-box"></div>
+            
+            <!-- Input Area with Message box and Buttons -->
+            <div class="input-area">
+                <input type="text" id="text" placeholder="Type a message..." class="chat-input" autocomplete="off">
+                <button onclick="startRec()" class="btn mic-btn">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                </button>
+                <button onclick="sendMsg()" class="btn send-btn">Send</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript code -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+

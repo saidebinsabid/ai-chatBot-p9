@@ -1,0 +1,175 @@
+/* 1. Google Font Import - Gets a nice font from the web */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* 2. Basic Reset - Removes default margins to make things look consistent */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 3. Body - Everything on the screen is placed nicely in the center */
+body {
+    min-height: 100vh; /* Takes up full screen height */
+    display: flex; /* Helps align content */
+    justify-content: center; /* Centers horizontally */
+    align-items: center; /* Centers vertically */
+    /* Beautiful blue-purple gradient background */
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    color: #333;
+}
+
+/* 4. Main Container - Wraps the whole app like a box */
+.main-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+/* 5. Header - Holds the logo and the title */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Round image logo with a simple white border */
+.logo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+/* Title text with a cool text-gradient effect */
+.title {
+    font-size: 24px;
+    font-weight: 600;
+    /* Gradient color on the text */
+    background: linear-gradient(to right, #2b5876, #4e4376);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* 6. Chat Container - The shiny glass-like box */
+.chat-container {
+    background: rgba(255, 255, 255, 0.85); /* Slightly transparent white */
+    border-radius: 20px; /* Rounded corners */
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Soft shadow */
+}
+
+/* 7. Chat Box - Where the messages appear */
+.chat-box {
+    width: 100%;
+    height: 350px;
+    overflow-y: auto; /* Makes it scrollable */
+    /* Inner gradient for the chat background */
+    background: linear-gradient(to bottom, #fdfbfb, #ebedee);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* Message Bubbles - Targets all paragraph tags inside chat-box */
+.chat-box p {
+    margin-bottom: 10px;
+    padding: 10px 14px;
+    border-radius: 15px; /* Rounded bubbles */
+    width: fit-content; /* Bubbles take up only needed space */
+    max-width: 80%; /* But not wider than 80% */
+    word-wrap: break-word; /* Prevents long words from breaking the box */
+    font-size: 15px !important;
+    clear: both; /* Keeps bubbles from stacking next to each other incorrectly */
+}
+
+/* Magic: Targets messages sent by YOU (JS adds style="text-align: right") */
+.chat-box p[style*="right"] {
+    /* Purple gradient for user */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    float: right; /* Pushes bubble to the right side */
+    border-bottom-right-radius: 2px; /* Sharp corner for pointing effect */
+}
+
+/* Magic: Targets messages from AI (JS adds style="text-align: left") */
+.chat-box p[style*="left"] {
+    /* Orange/Yellow gradient for AI */
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    color: #333;
+    float: left; /* Pushes bubble to the left side */
+    border-bottom-left-radius: 2px;
+}
+
+/* 8. Input Area - Holds the text box, mic, and send button */
+.input-area {
+    display: flex;
+    gap: 10px; /* Space between input and buttons */
+    align-items: center;
+}
+
+/* The text input box */
+.chat-input {
+    flex-grow: 1; /* Takes remaining space */
+    padding: 12px 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    background: #f0f2f5;
+    outline: none;
+}
+
+/* A subtle cool shadow when typing */
+.chat-input:focus {
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+
+/* 9. Button Styles */
+.btn {
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s; /* Smooth press effect */
+}
+
+/* Shrink button lightly when clicked */
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Microphone Button with a Pink/Red gradient */
+.mic-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%; /* Perfect circle */
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(245, 87, 108, 0.3);
+}
+
+/* Send Button with a Blue/Cyan gradient */
+.send-btn {
+    padding: 12px 20px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(79, 172, 254, 0.3);
+}
+
+/* 10. Scrollbar Styling (Makes scrollbar neat) */
+.chat-box::-webkit-scrollbar {
+    width: 6px;
+}
+.chat-box::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
