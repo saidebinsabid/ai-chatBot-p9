@@ -1,6 +1,8 @@
 # 🤖 Picaso - AI Chatbot Agent
 
-Welcome to to **Picaso**, a beginner-friendly Voice and Text AI Chatbot! 
+**🌐 Live Demo:** [https://saidebinsabid.github.io/ai-chatBot-p9/](https://saidebinsabid.github.io/ai-chatBot-p9/)
+
+Welcome to **Picaso**, a beginner-friendly Voice and Text AI Chatbot! 
 This project is an excellent starting point for anyone learning HTML, CSS, and JavaScript. It features a stunning, modern glassmorphism design and the ability to interact via text or microphone voice commands.
 
 ---
